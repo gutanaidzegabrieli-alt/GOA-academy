@@ -1,0 +1,41 @@
+<!-- შექმენით ნებისმიერი ოთხი ელემენტი, ერთზე გამოიყენეთ inline css, მეორეზე internal css, მესამეს და მეოთხეს internal-ის გამოყენებით დაადეთ კლასები (ერთი კლასი, მეორე ID)-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Example</title>
+    <style>
+       
+        .internal-style {
+            color: blue;
+            font-size: 20px;
+        }
+
+       
+        .class-style {
+            color: green;
+            font-weight: bold;
+        }
+
+        #id-style {
+            color: red;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="color: blue;">Inline CSS Element</h1>
+
+    
+    <p class="internal-style">Internal CSS Element</p>
+
+    <div class="class-style">Class-styled Element</div>
+
+    <div id="id-style">ID-styled Element</div>
+
+</body>
+</html>

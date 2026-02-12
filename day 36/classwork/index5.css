@@ -1,0 +1,10 @@
+/*იგივე პირობა, ოღონდ ის ოთხი ელემენტი უნდა დაალაგოთ ჰორიზონტალურად და ამასთანავე მოაქციეთ შუაში*/
+div {
+    display: flex;
+    gap: 10px; 
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
