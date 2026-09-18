@@ -1,0 +1,61 @@
+.before1::before {
+    content: "Before";
+}
+
+.before2::before {
+    content: "Start";
+}
+
+.after1::after {
+    content: "After";
+}
+
+.after2::after {
+    content: "End";
+}
+
+.letter1::first-letter {
+    font-size: 40px;
+    color: red;
+}
+
+.letter2::first-letter {
+    font-size: 40px;
+    color: blue;
+}
+
+.line1::first-line {
+    color: red;
+}
+
+.line2::first-line {
+    color: blue;
+}
+
+.selection1::selection {
+    background: black;
+    color: white;
+}
+
+.selection2::selection {
+    background: yellow;
+    color: red;
+}
+
+.list1 li::marker {
+    color: red;
+}
+
+.list2 li::marker {
+    color: blue;
+}
+
+dialog {
+    padding: 30px;
+    border: none;
+    border-radius: 15px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}

@@ -1,0 +1,10 @@
+/*შექმენით სია და bullet-ები და ჩამონათვალი იყოს ალფაბეტით, დიდი ასოები*/
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+li:before {
+    content: "• ";
+    text-transform: uppercase; /* დიდი ასოები */
+}

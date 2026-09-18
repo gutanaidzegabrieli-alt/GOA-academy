@@ -1,0 +1,15 @@
+/*შექმენით ul ელემენტი სამი პუნქტით: წითელი, ლურჯი, მწვანე. bullet-ებს მიეცით დისკის ფორმა და პოზიცია inside.*/
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    list-style-position: inside;
+}
+li {
+    color: red;
+}
+li:nth-child(2) {
+    color: blue;
+}
+li:nth-child(3) {
+    color: green;
+}

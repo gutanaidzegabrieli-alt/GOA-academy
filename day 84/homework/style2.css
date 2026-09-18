@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+#character {
+    width: 20px;
+    position: absolute;
+    left: 10px;
+    top: 30px;
+    cursor: pointer;
+}
+
+.jump {
+    animation: jump 1s;
+}
+
+@keyframes jump {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(5px);
+    }
+}
+
+#text {
+    position: absolute;
+    left: 350px;
+    top: 150px;
+    font-size: 25px;
+}

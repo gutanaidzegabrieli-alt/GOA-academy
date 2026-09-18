@@ -1,0 +1,8 @@
+/*გასტილეთ bullet-ები და მიეცით ოთხკუთხედის ფორმა.*/
+ul {
+    list-style-type: square;        
+}
+/*მათი პოციზია იყოს შიგნით*/
+ul {
+    list-style-position: inside;
+}

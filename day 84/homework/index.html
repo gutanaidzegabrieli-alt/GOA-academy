@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Sign up</h1>
+        <p class="subtitle">Sign up to continue</p>
+
+        <form id="form">
+
+            <input type="text" id="name" placeholder="Name">
+            <p id="nameError" class="error"></p>
+
+            <input type="email" id="email" placeholder="Email">
+            <p id="emailError" class="error"></p>
+
+            <input type="password" id="password" placeholder="Password">
+            <p id="passwordError" class="error"></p>
+
+            <button type="submit">Sign up</button>
+
+            <label class="remember">
+                <input type="checkbox">
+                Remember me
+            </label>
+
+            <div class="quick">
+                <span>ACCESS QUICKLY</span>
+            </div>
+
+            <div class="social">
+                <button type="button">Google</button>
+                <button type="button">Linkedin</button>
+                <button type="button">SSO</button>
+            </div>
+
+        </form>
+    </div>
+
+    <p class="signin">
+        Already have an account? <a href="#">Sign in</a>
+    </p>
+
+    <script src="script.js"></script>
+</body>
+</html>

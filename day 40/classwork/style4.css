@@ -1,0 +1,8 @@
+/* შექმენით div, linear gradient-ის გამოყენებით მიეცით მიმართულებება, 135 გრადუსით */
+
+div {
+    width: 1000px;
+    height: 1000px;
+    background: linear-gradient(135deg, rgb(255, 0, 0), rgb(125, 28, 160), blue);
+
+}

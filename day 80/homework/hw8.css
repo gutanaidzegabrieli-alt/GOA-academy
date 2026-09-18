@@ -1,0 +1,67 @@
+
+
+body{
+    background:#d9edf2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.passport{
+    width:850px;
+    background:white;
+    display:flex;
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.left,
+.right{
+    width:50%;
+    padding:20px;
+}
+
+.left{
+    border-right:2px solid #ddd;
+}
+
+h2{
+    color:#555;
+    margin-bottom:10px;
+}
+
+hr{
+    border:none;
+    height:2px;
+    background:skyblue;
+    margin-bottom:25px;
+}
+
+img{
+    width:120px;
+    height:150px;
+    display:block;
+    margin:0 auto 30px;
+    border-radius:5px;
+}
+
+p{
+    margin:18px 0;
+    color:#555;
+}
+
+
+
+.approved{
+    width:170px;
+    text-align:center;
+    color:red;
+    border:3px solid red;
+    padding:10px;
+    font-size:22px;
+    transform:rotate(-15deg);
+    margin-top:120px;
+    margin-left:auto;
+}

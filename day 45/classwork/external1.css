@@ -1,0 +1,10 @@
+/*3) შექმენი გვერდი სათაურით "ჩემი ვებსაიტი".CSS-ში გააკეთე:გვერდის background-color lightgrayსათაური იყოს purpleსათაურის font-size 40px სათაურის font-weight bold ტექსტს ჰქონდეს font-family Times New Roman.*/
+body {
+    background-color: lightgray;
+}
+h1 {
+    color: purple;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: "Times New Roman";
+}

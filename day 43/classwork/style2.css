@@ -1,0 +1,5 @@
+/* შექმენით ახალი სია და bullet-ები გასტილეთ რამე ნებისმიერი ფოტოთი */
+ul {
+    list-style-image: url("https://cdn-icons-png.flaticon.com/512/616/616408.png");
+    list-style-position: inside;
+}

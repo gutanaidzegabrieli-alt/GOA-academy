@@ -1,0 +1,38 @@
+/*2) შექემნით მოდალური ფანჯარა dialog თეგის დახმარებით, გამოიყენეთ მასზე backdrop პსევდო
+ ელემეტნი და გასტილეთ მოდალური ფანჯრის უკანა ფონი. (მოდალურ ფანჯარაში იყოს გამოყენებული
+  მინიმუმ 5 პარაგრაფის თეგი და 1 h1 თეგი, ასევე აუცილებლად უნდა ჰქონდეს close ღილაკი რათა
+   შეგეძლოთ ფანჯრის დახურვა*/
+
+dialog {
+    border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  background: rgb(239, 123, 123);
+  max-width: 500px;
+  margin: 100px auto;
+  position: relative;
+  color: aqua;
+}
+
+::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+.close-button {
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}

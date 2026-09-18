@@ -1,0 +1,14 @@
+/* 9) შექმენი ანიმაცია, რომელიც ელემენტს უსასრულოდ ატრიალებს (infinite loop) */ 
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.element {
+  animation: rotate 2s linear infinite;
+}

@@ -1,0 +1,49 @@
+<!--შექმენით ძალიან მარტივი საიტი, რომელსაც გაუწერთ სტილებს რომელიც იქნება განკუთვნილი ტელეფონებისთვის - პატარა ზომის არსებული ელემენტები-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <style>
+      
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        main {
+            padding: 15px;
+        }
+        .container {
+            max-width: 300px;
+            margin: 0 auto;
+        }
+        .item {
+            background-color: #f1f1f1;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        @media (max-width: 300px) {
+            .item {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Mobile-Friendly Site</h1>
+    </header>
+    <main>
+        <div class="container">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+        </div>
+    </main>
+</body>
+</html>

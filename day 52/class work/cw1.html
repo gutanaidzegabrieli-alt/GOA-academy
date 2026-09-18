@@ -1,0 +1,25 @@
+<!--2.პირობა:შექმენი პროგრამა,რომელიც ქულის მიხედვით განსაზღვრავს შეფასებას: 90 ზე მეტი ("A") - ფრიადი 80-89 ("B")  ძალიან ცუდი შედეგი 40 ზე ნაკლები ("F") ცვლადის სახელი რაც თქვენ გაგიხარდებათ და ინფორმაცია ცვლადში იყოს 67-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+    let score = 67;
+    let grade;
+    if (score > 90) {
+        grade = "A";
+    } else if (score >= 80) {
+        grade = "B";
+    } else if (score >= 40) {
+        grade = "C";
+    } else {
+        grade = "F";
+    }
+    console.log("Your grade is: " + grade);
+  </script>
+</body>
+</html>

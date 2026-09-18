@@ -1,0 +1,5 @@
+/*მოცემულია სექციები .article და .sidebar. დაწერეთ სელექტორი, რომელიც ორივე ამ სექციაში მყოფ button და a ელემენტებს მისცემს ერთნაირ padding-ს.*/
+
+:is(.article button, .article a, .sidebar button, .sidebar a) {
+    padding: 10px;
+}

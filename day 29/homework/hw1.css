@@ -1,0 +1,19 @@
+div {
+    background-color: lightblue;
+    padding: 30px;
+    width: 300px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+}

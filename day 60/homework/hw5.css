@@ -1,0 +1,7 @@
+ /* 7) დაწერე @media query, რომელიც გამოიყენება მაშინ, როცა ეკრანის სიგანე არის 768px-ზე ნაკლები  */
+
+@media (max-width: 768px) {
+  body {
+    background-color: lightblue;
+  }
+}

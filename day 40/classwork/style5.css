@@ -1,0 +1,6 @@
+/* შექმენით div, linear gradient-ის გამოყენებით დაყავით სამ ნაწილად, გამოიყენეთ მაგ. წითელი, ყვითელი და მწვანე */
+div {
+    width: 1000px;
+    height: 1000px;
+    background: linear-gradient(90deg, red, yellow, green);
+}

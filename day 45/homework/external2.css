@@ -1,0 +1,11 @@
+/*4) HTML-ში შექმენი: ერთი h1 სათაური ორი პარაგრაფი CSS-ში: h1-ს დაუყენე color darkgreen პარაგრაფებს color black პარაგრაფების font-size 18px  ერთ პარაგრაფს font-weight bold.*/
+h1 {
+    color: darkgreen;
+}
+p {
+    color: black;
+    font-size: 18px;
+}
+p:first-of-type {
+    font-weight: bold;
+}

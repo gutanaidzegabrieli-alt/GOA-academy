@@ -1,0 +1,6 @@
+/* შექმენით div, linear gradient-ის გამოყენებით მიეცით მიმართულება, მარჯვენა ზედა კუთხიდან მარცხენა ქვედა კუთხისკენ */
+div {
+    width: 1000px;
+    height: 1000px;
+    background: linear-gradient(225deg, rgb(13, 255, 0), rgb(25, 228, 195), blue);
+}

@@ -1,0 +1,8 @@
+/* რომელი pseudo-class რეაგირებს მაუსის მიტანაზე (მაგალითიც წამოადგინეთ, შექმენით რაიმე ელემენტი და გასტილეთ) */
+
+/* :hover pseudo-class რეაგირებს მაუსის მიტანაზე. */
+
+.button:hover {
+  background-color: lightblue;
+  cursor: pointer;
+}

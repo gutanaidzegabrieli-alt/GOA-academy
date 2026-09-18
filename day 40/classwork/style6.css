@@ -1,0 +1,6 @@
+/* შექმენით div, radial gradient-ის გამოყენებით, მიეცით 'წრის' ფორმა, შუაში იწყებს და ფართოვდება */
+div {
+    width: 1000px;
+    height: 1000px;
+    background: radial-gradient(circle, red, yellow, green);
+}

@@ -1,0 +1,5 @@
+/*შექმენით სია და bullet-ები იყოს ქართულ ენაზე*/
+ul {
+    list-style-type: none;
+    padding: 0;
+}

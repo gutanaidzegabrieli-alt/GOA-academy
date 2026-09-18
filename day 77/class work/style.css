@@ -1,0 +1,24 @@
+/*1) მოიყვანეთ ყველა პსევდო ელემენტის მაგალითი როგორიც არის before, after, first-letter, first-line, selection, placeholder და marker.*/
+
+
+p::first-line {
+  font-weight: bold;
+}
+p::first-letter {
+  font-size: 2em;
+}
+p::before {
+  content: "Start: ";
+}
+p::after {
+  content: " End.";
+}
+::selection {
+  background: yellow;
+}
+input::placeholder {
+  color: gray;
+}
+::marker {
+  color: red;
+}

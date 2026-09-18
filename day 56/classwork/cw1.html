@@ -1,0 +1,29 @@
+<!--რაც დღეს ავხსენით იმ მასალის გამოყენებით შეუცვალეთ ელემენტს პოზიცია (სად წავიდეს ეგ თქვენი ნებაა ;დ)-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .box {
+        width: 100px;
+        height: 100px;
+        padding: 50px;
+        background-color: blue;
+        border: 2px solid black;
+        transition: all 5s all;
+    }
+
+    .box:hover {
+        transform: scale(-0.5, -0.5);
+        transition: 5s all;
+    }
+</style>
+</head>
+<body>
+    <div class="contain"></div>
+    <div class="box"></div>
+</body>
+</html>

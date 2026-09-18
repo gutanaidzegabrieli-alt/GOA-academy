@@ -1,0 +1,15 @@
+.op {
+  width: 150px;
+  height: 100px;
+  display: inline-block;
+  background-color: green;
+  color: white;
+  text-align: center;
+  line-height: 100px;
+  margin: 5px;
+}
+
+.op1 { opacity: 1; }
+.op2 { opacity: 0.6; }
+.op3 { opacity: 0.3; }
+.op4 { opacity: 0.1; }

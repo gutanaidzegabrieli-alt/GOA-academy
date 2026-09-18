@@ -1,0 +1,12 @@
+/*1) შექმენი HTML ფაილი და დაუკავშირე External CSS ფაილი.გვერდზე დაწერე სათაური და ერთი პარაგრაფი. CSS-ში გააკეთე:გვერდის background-color იყოს ღია ფერისათაურის color იყოს ლურჯისათაურის font-size იყოს 35pxსათაურის font-weight იყოს boldგამოიყენე font-family Arial.*/
+
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: blue;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: Arial;
+}

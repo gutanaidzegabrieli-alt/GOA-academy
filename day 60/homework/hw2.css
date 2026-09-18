@@ -1,0 +1,15 @@
+/* 3) რა განსხვავებაა transition-სა და CSS Animation შორის? მოიყვანე მაგალითები */
+
+/* Transition გამოიყენება ელემენტის მდგომარეობის ცვლილებისას, მაგალითად hover-ზე, ხოლო CSS Animation საშუალებას აძლევს შექმნან უფრო რთული ანიმაციები, რომლებიც ავტომატურად იწყება და შეიძლება განმეორდეს. */
+
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: background-color 0.5s ease;
+}
+
+.box:hover {
+  background-color: blue;
+}

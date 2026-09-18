@@ -1,0 +1,7 @@
+/* შექმენით div, radial gradient-ის გამოყენებით, მიეცით 'ოვალური' ფორმა, შუაში იწყებს და ფართოვდება */
+
+div {
+    width: 1000px;
+    height: 1000px;
+    background: radial-gradient(ellipse, blue, yellow, green);
+}

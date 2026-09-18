@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.container {
+    width: 480px;
+    margin: 30px auto 20px;
+    padding: 45px 50px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #ddd;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: normal;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 50px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #aaa;
+    padding: 12px 2px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 5px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-bottom: 2px solid #287dcc;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+form > button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #287dcc;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.remember {
+    display: block;
+    margin-top: 25px;
+}
+
+.remember input {
+    margin-right: 8px;
+}
+
+.quick {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 45px 0 25px;
+    color: #777;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.quick::before,
+.quick::after {
+    content: "";
+    height: 1px;
+    background: #ddd;
+    flex: 1;
+}
+
+.social {
+    display: flex;
+    justify-content: space-between;
+}
+
+.social button {
+    width: 30%;
+    padding: 10px;
+    background: white;
+    border: 1px solid #b8d7f5;
+    border-radius: 5px;
+    color: #287dcc;
+    font-weight: bold;
+}
+
+.signin {
+    text-align: center;
+}
+
+.signin a {
+    color: #287dcc;
+}

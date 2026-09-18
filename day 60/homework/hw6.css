@@ -1,0 +1,7 @@
+/* 8) დაწერე @media query, რომელიც ცვლის ფონურ ფერს, როცა ეკრანი 1200px-ზე მეტია */
+
+@media (min-width: 1200px) {
+  body {
+    background-color: lightgreen;
+  }
+}

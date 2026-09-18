@@ -1,0 +1,6 @@
+/*შექმენით h1 თეგი, დააიმპორტეთ ფონტი: Osward, გასტილეთ შემდეგ ნაირად: ფერი მწვანე, გაადიდეთ ზომაში*/
+h1 {
+    font-family: 'Oswald', sans-serif;
+    color: green;
+    font-size: 36px;
+}
